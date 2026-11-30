@@ -20,7 +20,7 @@
 ### `npm run dev` fails with a Node version error
 
 **Symptom:** Vite stops at once and says your Node version is not supported, or fails with a syntax error inside `node_modules/vite`.
-**Cause:** Vite 7 needs Node 20.19 or newer (or 22.12 or newer on the 22 line).
+**Cause:** The kit needs Node 22.12 or newer: Vite 7 and the test script both need it.
 **Fix:**
 1. Run `node --version`.
 2. Install a newer Node (the current LTS is fine).
@@ -57,8 +57,8 @@
 ### `npm test` says it could not find the test files
 
 **Symptom:** an error naming `variants/**/*.node-test.js` or `src/**/*.node-test.js` as not found.
-**Cause:** the test script passes glob patterns to `node --test`. Older Node versions treat them as file names. [TODO: verify] which Node 20.x releases, if any, accept glob patterns here; Node 22 does.
-**Fix:** use Node 22 or newer, or list the files in the `test` script in `package.json` by name.
+**Cause:** the test script passes glob patterns to `node --test`. Older Node versions treat them as file names, which is one reason the kit needs Node 22.12 or newer.
+**Fix:** use Node 22.12 or newer, or list the files in the `test` script in `package.json` by name.
 
 ### A test you wrote does not run
 

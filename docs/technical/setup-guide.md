@@ -22,7 +22,7 @@
 
 | Tool | Version | Why |
 |------|---------|-----|
-| Node.js | 20.19 or newer, or 22.12 or newer | Vite 7's requirement. Node 22 or newer is the safest choice for `npm test` (see [troubleshooting](../user/troubleshooting.md#npm-test-says-it-could-not-find-the-test-files)). |
+| Node.js | 22.12 or newer | Needed by Vite 7 and by the test patterns in `npm test`; set in `engines` in `package.json`. |
 | npm | the one that comes with Node | Installs the two dependencies and runs the scripts. |
 | A modern browser | any current one | Must support ES modules and the canvas `roundRect` method, which the player drawing uses. |
 | Git | any | To clone your copy. |
@@ -104,11 +104,11 @@ node --test src/draw.node-test.js
 
 | Problem | Fix |
 |---------|-----|
-| `npm run dev` fails with a Node version or syntax error from Vite | Install Node 20.19+ or 22.12+, delete `node_modules/`, run `npm install` again. |
+| `npm run dev` fails with a Node version or syntax error from Vite | Install Node 22.12 or newer, delete `node_modules/`, run `npm install` again. |
 | `npm install` cannot find `brick-cityball` | Check your network and npm registry settings (`npm config get registry` should be the public registry). |
 | A blank court when opening `index.html` directly | Use `npm run dev` and its address; a `file://` page cannot load the modules. |
 | `Port 5173 is in use` | Use the other address Vite prints, or stop the other server. |
-| `npm test` cannot find the test files | Use Node 22 or newer; see [troubleshooting](../user/troubleshooting.md#npm-test-says-it-could-not-find-the-test-files). |
+| `npm test` cannot find the test files | Use Node 22.12 or newer; see [troubleshooting](../user/troubleshooting.md#npm-test-says-it-could-not-find-the-test-files). |
 | The court stops drawing and the console mentions `roundRect` | The browser is too old to have `roundRect`; update it. |
 
 More in [troubleshooting](../user/troubleshooting.md).

@@ -20,7 +20,7 @@
 
 You need:
 
-- **Node 20.19 or newer** (or 22.12 or newer on the 22 line). Check with `node --version`.
+- **Node 22.12 or newer**. Check with `node --version`.
 - **Your copy** of the kit on your machine: on GitHub, "Use this template", then clone your new repository.
 - A code editor and a browser.
 

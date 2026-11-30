@@ -55,7 +55,7 @@ Whichever host you use, the settings are the same:
 | Build command | `npm run build` |
 | Output (publish) folder | `dist` |
 | Install command | `npm install` (the host's default) |
-| Node version | 20.19 or newer, or 22.12 or newer |
+| Node version | 22.12 or newer |
 | Environment variables | none |
 
 Most hosts detect Vite and fill these in for you. Connect your repository, and every push to your main branch deploys.

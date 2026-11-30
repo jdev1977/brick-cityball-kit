@@ -25,7 +25,7 @@ Usage notes:
 
 Vite brings its own dependencies (among them esbuild, Rollup and PostCSS, all MIT); they are used only while developing and building, and none of them ships in your game. `package-lock.json` pins every one.
 
-Vite 7 needs Node 20.19 or newer (or 22.12 or newer on the 22 line). This is the reason for the Node version in the [setup guide](setup-guide.md).
+Vite 7 needs Node 20.19 or newer, or 22.12 or newer on the 22 line. The kit asks for 22.12 or newer, because `npm test` also needs Node 22 (see the [setup guide](setup-guide.md)).
 
 ## Built in, no install
 
