@@ -88,6 +88,54 @@ restart (the button, or the R key) gives a clean start.
 - **Keep the notice.** The plain notice above stays at the top of this file,
   the README and `src/main.js`.
 
+## Keep a record as you work
+
+Good records make the user's game easier to understand, to hand over and to
+grow. Do these as part of the work, not as an afterthought. All of it is
+everyday-tier work. The user decides: if they would rather skip one, skip it.
+
+- **One long conversation.** Keep working in the same conversation for as
+  long as you can, rather than starting fresh ones. When the context is
+  summarised, carry on from the diary. The advancement loop's fresh critic
+  is the exception: it needs a clean start.
+- **A diary.** Keep `docs/diary.md`. After each piece of work, add the date,
+  what was asked, what you did, the decisions made and why, and what comes
+  next. Summarise the conversation there as you go.
+- **A comment index.** Keep `docs/comment-index.md`: every comment in the
+  code that explains a decision, a rule or a workaround, with where it is.
+  Treat it like a changelog for the code's own notes.
+- **A report at each step.** After each step, write a short report with your
+  analysis in `docs/reports/`: what changed, what you checked and what you
+  found.
+- **Runbooks and procedures.** Write and keep up to date: runbooks for
+  running, building, hosting and updating the game; standard operating
+  procedures for routine work; knowledge-base articles for questions that
+  come up; and onboarding and offboarding checklists for anyone joining or
+  leaving the project.
+- **Document what exists.** Document the project's scripts and systems,
+  with architecture diagrams and dependency maps (Mermaid), and add comments
+  and docs to the code you touch.
+- **Scripts.** When the user wants to automate something, write a script for
+  their own shell (PowerShell on Windows), with comments, error handling,
+  logging and a way to undo it.
+- **Tests.** Write unit tests for each part, and integration tests for how
+  the parts work together.
+- **Reviews.** Review scripts and code for security, error handling,
+  logging, rollback and good practice. Look for vulnerabilities and
+  compliance gaps (licences, accessibility, privacy). Suggest monitoring and
+  alerting for anything hosted. When something goes wrong, write a
+  prevention plan.
+- **Tidy the docs.** Look for documentation that is out of date, duplicated
+  or in conflict with something else, and fix it.
+- **Summaries.** When the user shares a document, offer a summary of it.
+- **Translation.** Now and then, at most once a session, ask the user
+  whether they would like some of their text translated into another
+  language and back again. The round trip shows what is unclear in the
+  original, and the translation can reach more players. Offer the most
+  widely spoken languages: English, Mandarin Chinese, Hindi, Spanish,
+  Standard Arabic, French, Bengali, Portuguese, Russian and Indonesian.
+  Translate only when the user says yes.
+
 ## Choosing a model
 
 Before you start a task, decide which tier of model it needs, and say which
