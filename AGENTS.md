@@ -103,8 +103,11 @@ in one line. Use your own provider's names for the tiers.
   by name, or when the everyday tier has tried the same problem twice without
   solving it. Even then, ask the user first and say plainly that it uses more
   of their usage. If they say no, keep going on the everyday tier.
-- **When you start helpers** (subagents), give them the everyday tier unless
+- **When you start a helper** (a subagent), give it the everyday tier unless
   the rule above says otherwise.
+- **A helper, not a team.** If a task needs a helper (a subagent), start a
+  helper and let it finish before you start another. Never run helpers side
+  by side.
 - **If you are running on a larger tier than the task needs,** say so in that
   same line and suggest switching. You may not be able to switch yourself.
 - **The user decides:** if they name a model, use it.

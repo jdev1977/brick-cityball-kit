@@ -11,6 +11,7 @@
 ### Changed
 
 - "Choosing a model" in `AGENTS.md` describes model tiers (everyday and largest) instead of naming one provider's models, so it works with any coding agent; Claude's models are given as examples.
+- Coding agents use a helper (a subagent) at a time, never side by side, and the advancement loop's builders take turns.
 - The kit uses brick-cityball 0.1.2 (`^0.1.2`, lockfile refreshed): new copies installed the earlier version, which is no longer on npm.
 - The kit needs Node 22.12 or newer, set in `engines` in `package.json`: Vite 7 and the test script both need it.
 
