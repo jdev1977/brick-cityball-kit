@@ -10,6 +10,7 @@
 
 ### Changed
 
+- The kit uses brick-cityball 0.1.2 (`^0.1.2`, lockfile refreshed): new copies installed the earlier version, which is no longer on npm.
 - The kit needs Node 22.12 or newer, set in `engines` in `package.json`: Vite 7 and the test script both need it.
 
 ### Added

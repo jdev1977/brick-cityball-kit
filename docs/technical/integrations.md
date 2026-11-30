@@ -30,7 +30,7 @@ It does not draw, read keys or keep time; your code does those. It is MIT licens
 
 ## How it is set up
 
-- **Installed** from npm by `npm install`, as `"brick-cityball": "^0.1.0"` in `package.json`.
+- **Installed** from npm by `npm install`, as `"brick-cityball": "^0.1.2"` in `package.json`.
 - **Created** in `newGame()` in `src/main.js`:
 
   ```js

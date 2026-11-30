@@ -10,12 +10,12 @@
 
 | Package | Range in `package.json` | Locked version | Licence | Purpose |
 |---------|-------------------------|----------------|---------|---------|
-| `brick-cityball` | `^0.1.0` | 0.1.0 | MIT | The engine: state, the two rules, the score, the ball's movement, the bots Gus and Lefty, and the plugin hooks. Imported in `src/main.js` (`createGame`) and in the modes (for example `stepBall`). It has no dependencies of its own. |
+| `brick-cityball` | `^0.1.2` | 0.1.2 | MIT | The engine: state, the two rules, the score, the ball's movement, the bots Gus and Lefty, and the plugin hooks. Imported in `src/main.js` (`createGame`) and in the modes (for example `stepBall`). It has no dependencies of its own. |
 
 Usage notes:
 
 - Use only its public API (`createGame`, `dispatch`, `getState`, `subscribe`, `reset`, `use`, the hooks and the exported helpers). Never edit it in `node_modules` or copy its source; see [AGENTS.md](../../AGENTS.md).
-- It is a 0.x package, so a minor version can change behaviour. `^0.1.0` accepts 0.1.x updates only. How to update: [runbook](../ops/runbook.md). What the kit uses from it: [integrations.md](integrations.md).
+- It is a 0.x package, so a minor version can change behaviour. `^0.1.2` accepts 0.1.x updates only. How to update: [runbook](../ops/runbook.md). What the kit uses from it: [integrations.md](integrations.md).
 
 ## Development
 
