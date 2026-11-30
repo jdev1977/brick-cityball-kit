@@ -116,15 +116,16 @@ A variant splits into at most 4 parts that can be judged on their own:
   by the lead, which puts the parts together into one variant object for the
   `variants` list in `src/main.js`: a `name`, its `plugins`, and optionally a
   `draw(ctx, state, camera, view)` and an `onKey(event, controls)` (see the comment
-  above that list). Builders never touch each other's files, so they can
-  work in parallel, and every gap maps to one file.
+  above that list). Builders never touch each other's files, so every gap
+  maps to one file.
 - **The contract comes before any building.** Write into the brief: the new
   action types, prefixed with the variant's name (for example
   `myVariant/start`); the one state key the variant owns, named after it;
   what the look and feel parts receive (the state and the controls); and
   the invariants (things that must always hold). Builders build to the
   contract.
-- **Order**, when builders cannot run in parallel: Data, Rule, Look, Feel.
+- **Order:** builders take turns, in this order: Data, Rule, Look, Feel.
+  Each finishes before the next starts.
 
 ## Step 3: one builder per part
 
@@ -277,8 +278,8 @@ the report as ideas; they never start a new round by themselves.
 ## With and without subagents
 
 **If you can start subagents:** the lead stays in the main session;
-builders are subagents (in parallel when you can, since their files do not
-overlap); every round gets a new critic subagent, and the end gets a new
+builders are subagents, a helper at a time, each finishing before the next
+starts; every round gets a new critic subagent, and the end gets a new
 final critic. Use the user's usual model; never move to a costlier one
 without asking.
 
