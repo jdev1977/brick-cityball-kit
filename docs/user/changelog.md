@@ -11,6 +11,7 @@
 ### Changed
 
 - "Choosing a model" in `AGENTS.md` describes model tiers (everyday and largest) instead of naming one provider's models, so it works with any coding agent; Claude's models are given as examples.
+- `AGENTS.md` asks coding agents to explain in full: detailed explanations, step-by-step reasoning, options, risks, rollback plans, executive and technical summaries, FAQs, and reports in set sections (executive summary to appendices). A shorter answer when the user asks for one.
 - `AGENTS.md` asks coding agents to keep a record as they work: one long conversation, a diary, a comment index, a report at each step, runbooks and procedures, tests, reviews, tidy docs, summaries, and an occasional offer to translate.
 - Coding agents use a helper (a subagent) at a time, never side by side, and the advancement loop's builders take turns.
 - The kit uses brick-cityball 0.1.2 (`^0.1.2`, lockfile refreshed): new copies installed the earlier version, which is no longer on npm.

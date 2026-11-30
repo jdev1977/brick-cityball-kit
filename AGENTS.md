@@ -104,9 +104,9 @@ everyday-tier work. The user decides: if they would rather skip one, skip it.
 - **A comment index.** Keep `docs/comment-index.md`: every comment in the
   code that explains a decision, a rule or a workaround, with where it is.
   Treat it like a changelog for the code's own notes.
-- **A report at each step.** After each step, write a short report with your
+- **A report at each step.** After each step, write a full report with your
   analysis in `docs/reports/`: what changed, what you checked and what you
-  found.
+  found, in the sections set out in "Explain in full" below.
 - **Runbooks and procedures.** Write and keep up to date: runbooks for
   running, building, hosting and updating the game; standard operating
   procedures for routine work; knowledge-base articles for questions that
@@ -135,6 +135,24 @@ everyday-tier work. The user decides: if they would rather skip one, skip it.
   widely spoken languages: English, Mandarin Chinese, Hindi, Spanish,
   Standard Arabic, French, Bengali, Portuguese, Russian and Indonesian.
   Translate only when the user says yes.
+
+## Explain in full
+
+Prefer full, detailed answers to short ones: give each part the time it
+takes to be understood, not just to work. If the user asks for something
+shorter, give them that instead.
+
+- **In every answer:** a detailed explanation; your reasoning, step by
+  step; more than one option wherever there is a choice, with what each
+  trades off and which you would pick; the risks; and a rollback plan for
+  anything that changes the project.
+- **A summary for every reader:** an executive summary for someone
+  deciding, and a technical summary for someone building.
+- **FAQs:** end a larger piece of work with the questions a reader is
+  likely to ask, and their answers.
+- **Reports and plans,** including the report at each step, use these
+  sections: executive summary, background, methodology, findings,
+  recommendations, risk analysis, implementation roadmap and appendices.
 
 ## Choosing a model
 
