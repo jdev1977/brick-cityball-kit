@@ -8,6 +8,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The kit needs Node 22.12 or newer, set in `engines` in `package.json`: Vite 7 and the test script both need it.
+
 ### Added
 
 - Documentation in `docs/`: architecture and design decisions, the API reference for every function in `src/` and `variants/`, the data model, configuration, setup, building and hosting, security, the engine integration, QA use cases and test data, the user guide, FAQ, troubleshooting, glossary, this changelog, and the maintenance runbook.

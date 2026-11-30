@@ -16,7 +16,7 @@
 
 ## The environment
 
-- Node 20.19 or newer, and `npm install` run once (see the [setup guide](../technical/setup-guide.md)).
+- Node 22.12 or newer, and `npm install` run once (see the [setup guide](../technical/setup-guide.md)).
 - Tests are files ending `.node-test.js` under `src/` or `variants/`, using `node:test` and `node:assert/strict`.
 - No browser is needed: drawing tests pass a stand-in for the canvas context (see below).
 - Nothing to clean up between tests: every test makes its own state.

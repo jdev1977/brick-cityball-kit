@@ -97,7 +97,7 @@ npm test         # the tests
 npm run build    # a production build in dist/
 ```
 
-Edit `src/main.js` and the page reloads. Needs Node 20.19 or newer.
+Edit `src/main.js` and the page reloads. Needs Node 22.12 or newer.
 
 </details>
 
