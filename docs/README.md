@@ -83,7 +83,6 @@
 | [ops/runbook.md](ops/runbook.md) | Updating the engine and Vite, clearing caches, redeploying, refreshing the screenshots. |
 | [contributing.md](contributing.md) | How to make changes to your copy, or send one upstream. |
 | [onboarding.md](onboarding.md) | For someone joining work on a copy: what to read first and good first tasks. |
-| [docs-plan.md](docs-plan.md) | How these docs were planned and written. |
 
 ## Already covered elsewhere
 
