@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- This is Brick CityBall, a simplified model written for people building their own product. It is not the same model more advanced games use, but it is a starter kit that gets you on your way. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Untitled Brick CityBall project</title>
+    <!-- Placeholder identity: rename the project and change these colours to
+         your own. Keep them unlike the real product's. -->
+    <style>
+      :root {
+        --bg: #f3efe6;
+        --ink: #24323f;
+        --accent: #1f9e96;
+        --muted: #7a7466;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        font: 16px/1.5 system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      .notice { margin: 0; padding: 6px 16px; font-size: 12px; color: var(--muted); }
+      header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 6px 16px; }
+      header h1 { font-size: 18px; margin: 0 auto 0 0; }
+      #court { flex: 1; width: 100%; min-height: 0; display: block; touch-action: none; }
+      button, select {
+        font: inherit;
+        min-height: 44px;
+        padding: 8px 14px;
+        border: 0;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #fff;
+        touch-action: manipulation;
+      }
+      select { background: #fff; color: var(--ink); border: 1px solid var(--muted); }
+      .help { margin: 0; padding: 4px 16px 8px; font-size: 13px; color: var(--muted); }
+      .pad { display: none; justify-content: space-between; align-items: center; padding: 8px 16px 16px; gap: 12px; }
+      .pad .arrows { display: grid; grid-template-columns: repeat(3, 56px); grid-template-rows: repeat(2, 56px); gap: 6px; }
+      .pad .arrows button { padding: 0; }
+      #swing { min-width: 120px; min-height: 80px; font-size: 20px; }
+      @media (pointer: coarse) { .pad { display: flex; } .help { display: none; } }
+      /* A phone held sideways: the pad floats over the court so the court keeps its height. */
+      @media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+        .notice { padding: 2px 16px; font-size: 10px; }
+        header { padding: 2px 16px; }
+        .pad { position: fixed; left: 0; right: 0; bottom: 0; pointer-events: none; }
+        .pad button { pointer-events: auto; opacity: 0.85; }
+      }
+    </style>
+  </head>
+  <body>
+    <p class="notice">This is Brick CityBall, a simplified model written for people building their own product. It is not the same model more advanced games use, but it is a starter kit that gets you on your way.</p>
+    <header>
+      <h1>Untitled project</h1>
+      <label>Mode <select id="mode" aria-label="Mode"></select></label>
+      <button id="restart" type="button">Restart</button>
+    </header>
+    <canvas id="court" aria-label="The court"></canvas>
+    <p class="help">Arrows or WASD to move, Space to serve and swing (lean left or right to aim), R to restart.</p>
+    <div class="pad">
+      <div class="arrows">
+        <span></span><button type="button" data-key="ArrowUp" aria-label="Up">▲</button><span></span>
+        <button type="button" data-key="ArrowLeft" aria-label="Left">◀</button><button type="button" data-key="ArrowDown" aria-label="Down">▼</button><button type="button" data-key="ArrowRight" aria-label="Right">▶</button>
+      </div>
+      <button id="swing" type="button">Swing</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "my-brick-cityball-project",
+  "private": true,
+  "version": "0.0.0",
+  "description": "My own project, started from the Brick CityBall kit.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"variants/**/*.node-test.js\" \"src/**/*.node-test.js\""
+  },
+  "dependencies": {
+    "brick-cityball": "^0.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
