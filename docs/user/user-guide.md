@@ -154,7 +154,8 @@ Give your mode an `onKey(event, controls)` function. It is called on every key p
 - add rules and modes as variants, through the engine's hooks, and never edit the engine;
 - build each new part in plain JavaScript with you, one understood step at a time, rather than adding a library; a library you name yourself is your choice;
 - test what it adds.
-- keep the docs in step: every change updates the README and the pages in `docs/` that it touches, including a line in the [changelog](changelog.md), in the same change.
+- keep the docs in step: every change updates the README and the pages in `docs/` that it touches, including a line in the [changelog](changelog.md), in the same change;
+- keep a record as it works: a diary of what was asked and decided (`docs/diary.md`), an index of the code's comments (`docs/comment-index.md`), a short report after each step (`docs/reports/`), and runbooks, procedures and reviews as the game grows. Now and then it may offer to translate your text into another language and back.
 
 To change how agents work in your copy, edit `AGENTS.md`.
 
