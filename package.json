@@ -15,7 +15,7 @@
     "test": "node --test \"variants/**/*.node-test.js\" \"src/**/*.node-test.js\""
   },
   "dependencies": {
-    "brick-cityball": "^0.1.0"
+    "brick-cityball": "^0.1.2"
   },
   "devDependencies": {
     "vite": "^7.0.0"

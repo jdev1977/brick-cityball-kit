@@ -26,7 +26,7 @@ There is no production process to start or stop: the host serves files. To take 
 
 ## Update the engine
 
-The engine is a 0.x package, and `package.json` asks for `^0.1.0`, which accepts 0.1.x releases only. A 0.2 release may change behaviour, so it is a deliberate step.
+The engine is a 0.x package, and `package.json` asks for `^0.1.2`, which accepts 0.1.x releases from 0.1.2 on. A 0.2 release may change behaviour, so it is a deliberate step.
 
 1. See what is available:
 
