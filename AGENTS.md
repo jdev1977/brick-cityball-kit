@@ -108,8 +108,8 @@ everyday-tier work. The user decides: if they would rather skip one, skip it.
   analysis in `docs/reports/`: what changed, what you checked and what you
   found, in the sections set out in "Explain in full" below.
 - **Runbooks and procedures.** Write and keep up to date: runbooks for
-  running, building, hosting and updating the game; standard operating
-  procedures for routine work; knowledge-base articles for questions that
+  running, building, hosting and updating the game; operating procedures
+  (SOPs) for routine work; knowledge-base articles for questions that
   come up; and onboarding and offboarding checklists for anyone joining or
   leaving the project.
 - **Document what exists.** Document the project's scripts and systems,
@@ -133,7 +133,7 @@ everyday-tier work. The user decides: if they would rather skip one, skip it.
   language and back again. The round trip shows what is unclear in the
   original, and the translation can reach more players. Offer the most
   widely spoken languages: English, Mandarin Chinese, Hindi, Spanish,
-  Standard Arabic, French, Bengali, Portuguese, Russian and Indonesian.
+  Arabic, French, Bengali, Portuguese, Russian and Indonesian.
   Translate only when the user says yes.
 
 ## Explain in full
