@@ -42,7 +42,7 @@
 
 ### Changed
 
-- The advancement loop, and the agent guidance, now ask for every part to be built from scratch in plain JavaScript, one understood step at a time, for any concept, not only for more lifelike play.
+- The advancement loop, and the agent guidance, now ask for every part to be built from scratch in plain JavaScript, one understood step at a time, for any concept.
 - The advancement loop took its current name, and the "What this is" section of `AGENTS.md` was extended.
 - The notice at the top of the page, the README, `AGENTS.md` and `src/main.js` took its final wording.
 - The scene is centred top to bottom, whatever the window's shape, so no window size leaves a large empty band.

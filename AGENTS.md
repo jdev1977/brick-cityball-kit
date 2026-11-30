@@ -84,7 +84,7 @@ restart (the button, or the R key) gives a clean start.
   is not finished while any doc still describes the old behaviour. Check
   that the links still resolve.
 - **Make it the user's own.** The name, colours and art are placeholders.
-  Replace them with the user's, and keep them unlike the real product's.
+  Replace them with the user's.
 - **Keep the notice.** The plain notice above stays at the top of this file,
   the README and `src/main.js`.
 
