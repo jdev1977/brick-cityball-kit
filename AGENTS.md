@@ -90,19 +90,24 @@ restart (the button, or the R key) gives a clean start.
 
 ## Choosing a model
 
-If you run on Claude, sort every task you are asked for by the model it
-needs before you start, and say which in one line.
+Before you start a task, decide which tier of model it needs, and say which
+in one line. Use your own provider's names for the tiers.
 
-- **Sonnet, by default, for everything here:** features, variants, physics
-  and collisions built step by step, drawing, bots, bug fixes, tests and
-  docs. This is a small kit with simple rules, and Sonnet is capable of
-  building any feature the user wants for it.
-- **Opus or Fable, reluctantly:** only when the user asks for one of them by
-  name, or when Sonnet has tried the same problem twice without solving it.
-  Even then, ask the user first and say plainly that it uses more of their
-  usage. If they say no, keep going with Sonnet.
-
-The user decides: if they name a model, use it.
+- **The everyday tier, by default** (the balanced model most providers offer,
+  such as Claude Sonnet): features, variants, physics and collisions built
+  step by step, drawing, bots, bug fixes, tests and docs. This is a small kit
+  with simple rules, and an everyday model can build any feature the user
+  wants for it.
+- **The largest tier, reluctantly** (the provider's most capable and most
+  costly model, such as Claude Opus or Fable): only when the user asks for it
+  by name, or when the everyday tier has tried the same problem twice without
+  solving it. Even then, ask the user first and say plainly that it uses more
+  of their usage. If they say no, keep going on the everyday tier.
+- **When you start helpers** (subagents), give them the everyday tier unless
+  the rule above says otherwise.
+- **If you are running on a larger tier than the task needs,** say so in that
+  same line and suggest switching. You may not be able to switch yourself.
+- **The user decides:** if they name a model, use it.
 
 ## Ideas to build next
 
